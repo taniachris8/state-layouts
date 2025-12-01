@@ -2,11 +2,7 @@ import "./App.css";
 import { Store } from "./components/Store.jsx";
 
 function App() {
-  return (
-    <>
-      <Store />
-    </>
-  );
+  return <Store />
 }
 
 export default App;
